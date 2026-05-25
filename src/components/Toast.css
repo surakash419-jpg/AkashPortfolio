@@ -1,0 +1,18 @@
+.toast {
+  position: fixed;
+  bottom: 2rem; right: 2rem;
+  padding: 1rem 1.5rem;
+  background: rgba(5, 30, 20, 0.9);
+  border: 1px solid rgba(0, 200, 100, 0.4);
+  border-radius: var(--radius-lg);
+  color: #80ffc0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  z-index: 9999;
+  transform: translateY(100px);
+  opacity: 0;
+  transition: all 0.4s var(--ease-expo);
+  backdrop-filter: blur(16px);
+  pointer-events: none;
+}
+.toast.show { transform: translateY(0); opacity: 1; }
