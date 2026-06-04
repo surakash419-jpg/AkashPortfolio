@@ -5,7 +5,7 @@ import './Contact.css';
 const CONTACT_ITEMS = [
   { icon: '📧', label: 'Email',         val: 'mail@gmail.com.io' },
   { icon: '📍', label: 'Location',      val: '15/16Southstreet krishnancoil,nagercoil, CA (Remote-first)' },
-  { icon: '⏰', label: 'Response Time', val: 'Within 20 hours' },
+  { icon: '⏰', label: 'Response Time', val: 'Within 24 hours' },
 ];
 
 export default function Contact({ onToast }) {
@@ -52,7 +52,7 @@ export default function Contact({ onToast }) {
             </h2>
             <p className="contact__intro">
               Have a project in mind or just want to say hi? I'd love to hear from you.
-              Typically respond within 20 hours.
+              Typically respond within 24 hours.
             </p>
             <div className="contact__items">
               {CONTACT_ITEMS.map(({ icon, label, val }) => (

@@ -1,7 +1,6 @@
 import React from 'react';
 import './Hero.css';
 
-
 export default function Hero() {
   const scrollTo = (e, href) => {
     e.preventDefault();
